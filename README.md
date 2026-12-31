@@ -1,79 +1,87 @@
 # Quantum Solution — Training Booking and Payment System
 
-> **Documented business analysis case study / proposed solution for Dewal Co.**
->
-> This repository documents the business analysis work for the *Quantum Solution – Training Booking and Payment System*. It is a **proposed solution**: it does **not** claim system implementation, deployment, or measured business outcomes.
+> Business analysis case study documenting a proposed training booking and online payment solution for Dewal Co.
 
-## 1. Project overview
+**At a glance**
 
-| | |
-|---|---|
-| **Client** | Dewal Co. (training provider) |
-| **Project** | Quantum Solution — Training Booking and Payment System |
-| **Engagement type** | Business analysis case study (documentation of a proposed solution) |
-| **Prepared by** | Gilbert ([@nchongboh](https://github.com/nchongboh)) — PhD-qualified Business Analyst & Research Scientist |
+- **Business problem:** Manual, spreadsheet-driven training booking (telephone/email, manual approvals) that does not scale and offers no self-service or online payment.
+- **Proposed solution:** A revamped website with automated training booking and online payment, replacing the manual workflow.
+- **BA focus:** Stakeholder analysis, as-is/to-be process mapping, scope and requirements, MoSCoW prioritisation, Agile/Scrum planning, MVP scoping, and KPI definition.
+- **Key skills:** Business analysis, process mapping, requirements elicitation, stakeholder management, Agile delivery, gap analysis.
 
-Dewal Co. needed a more efficient, cost-effective way to handle training bookings. This case study documents the business analysis behind a proposed solution: a revamped website with an automated training booking and online payment system replacing the manual, spreadsheet-driven booking workflow.
+**My BA approach**
 
-## 2. Business problem (as documented)
+- Understood the current (as-is) state: bookings handled over telephone and email, manual approvals, and Excel-based administration that limited scalability.
+- Identified and analysed stakeholders for the proposed solution (stakeholder analysis documented).
+- Defined scope and documented requirements through elicitation and gap analysis against the manual process.
+- Prioritised requirements using MoSCoW and structured delivery with epics and a Work Breakdown Structure (WBS).
+- Scoped a minimum viable product (MVP) and planned delivery using an Agile/Scrum approach.
+- Defined KPIs and progress reporting to measure the proposed solution.
 
-The documented current ("as-is") state of booking administration at Dewal Co. was:
+**Key deliverables**
 
-- Training bookings were handled over **telephone and email**.
-- Approvals were carried out **manually**, causing delays and coordination overhead.
-- Administration of bookings and related data was managed through **Excel spreadsheets**.
+*Available now:*
 
-These manual processes limited scalability, increased administrative burden, and provided no direct channel for customers to self-serve bookings or pay online.
+- `README.md` — this case-study overview and repository index.
+- Folder index READMEs: `documentation/`, `process-models/`, `project-management/`, `design/` — each describes its purpose and the artefacts it will hold.
 
-## 3. Objectives
+*Planned artefacts (described but not present as files in this repository):*
 
-The documented objectives of the proposed solution were:
+- As-is / to-be process maps (booking, approval and payment workflows).
+- Wireframes for the proposed website.
+- Detailed requirements documentation, epics, WBS, MoSCoW prioritisation and MVP scope.
+- KPI definitions and progress reporting.
 
-1. Deliver a **cost-effective** solution.
-2. **Automate the training booking process.**
-3. **Revamp the company website** as the primary booking channel.
-4. Enable **online payments** for bookings.
+**Detailed case study**
 
-## 4. Business analysis activities (as documented)
+## Project overview
 
-The case study documents the following BA activities across the engagement:
+- **Client:** Dewal Co. (training provider).
+- **Project:** Quantum Solution — Training Booking and Payment System.
+- **Engagement type:** Business analysis case study (documentation of a proposed solution).
+- **Prepared by:** Gilbert (@nchongboh) — PhD-qualified Business Analyst & Research Scientist.
+- Dewal Co. needed a more efficient, cost-effective way to handle training bookings. This case study documents the business analysis behind a proposed solution: a revamped website with an automated training booking and online payment system replacing the manual, spreadsheet-driven booking workflow.
 
-| Area | Documented activities |
-|---|---|
-| Stakeholder management | Stakeholder analysis |
-| Process analysis | As-is / to-be process mapping |
-| Scope & requirements | Scope definition, requirements elicitation and documentation, gap analysis |
-| Prioritisation | MoSCoW prioritisation |
-| Planning & delivery | Agile / Scrum approach, MVP scoping, epics and Work Breakdown Structure (WBS) |
-| Design | Wireframes for the proposed web solution |
-| Measurement & reporting | KPI definition and progress reporting |
+## Business problem (as-is)
 
-## 5. Repository structure
+- Training bookings were handled over telephone and email.
+- Approvals were carried out manually, causing delays and coordination overhead.
+- Administration of bookings and related data was managed through Excel spreadsheets.
+- These manual processes limited scalability, increased administrative burden, and provided no direct channel for customers to self-serve bookings or pay online.
 
-```
-quantum-solution-business-analysis/
-├── README.md                  # This file – case study overview and index
-├── documentation/             # Business analysis documentation
-│                              #   (case study write-up, business problem,
-│                              #    objectives, requirements overview)
-├── process-models/            # As-is / to-be process maps
-│                              #   (booking, approval and payment workflows)
-├── project-management/        # Delivery planning artefacts
-│                              #   (epics, WBS, MoSCoW prioritisation, MVP scope,
-│                              #    KPIs and progress reporting)
-└── design/                    # Design artefacts
-                               #   (wireframes for the proposed website solution)
-```
+## Objectives
 
-Each folder contains a README explaining its purpose and the artefacts it holds. Placeholder READMEs mark where documented artefacts belong; nothing beyond the documented case study has been fabricated.
+- Deliver a cost-effective solution.
+- Automate the training booking process.
+- Revamp the company website as the primary booking channel.
+- Enable online payments for bookings.
 
-## 6. Scope note / disclaimer
+## Business analysis activities
 
-- This repository is a **documented case study / proposed solution**.
-- It does **not** claim that the system was implemented, nor any **measured business outcomes**.
-- The original source document (PDF) is **not** included in this repository.
+- **Stakeholder management:** stakeholder analysis.
+- **Process analysis:** as-is / to-be process mapping.
+- **Scope & requirements:** scope definition, requirements elicitation and documentation, gap analysis.
+- **Prioritisation:** MoSCoW prioritisation.
+- **Planning & delivery:** Agile / Scrum approach, MVP scoping, epics and Work Breakdown Structure (WBS).
+- **Design:** wireframes for the proposed web solution.
+- **Measurement & reporting:** KPI definition and progress reporting.
 
-## 7. Related
+## Repository structure
 
-- 🏠 Profile: [github.com/nchongboh](https://github.com/nchongboh)
-- ✨ Profile README: [nchongboh/nchongboh](https://github.com/nchongboh/nchongboh)
+- `README.md` — this file (case study overview and index).
+- `documentation/` — index of business analysis documentation.
+- `process-models/` — index of as-is / to-be process maps.
+- `project-management/` — index of delivery planning artefacts.
+- `design/` — index of design artefacts (wireframes).
+
+Each folder contains an index README explaining its purpose and the artefacts it will hold. Placeholder READMEs mark where documented artefacts belong; nothing beyond the documented case study has been fabricated.
+
+**Skills demonstrated**
+
+Business Analysis · Process Mapping (As-Is/To-Be) · Requirements Elicitation · Gap Analysis · Stakeholder Analysis · MoSCoW Prioritisation · Agile & Scrum · MVP Scoping · Epics & WBS · KPI Definition · Wireframing (planned)
+
+**Project status and integrity**
+
+This repository is a documented case study / proposed solution. It does not claim that the system was implemented, deployed, or that any measured business outcomes were achieved. Process maps, wireframes, detailed requirements, epics/WBS, and KPI artefacts are planned and described but are not present as completed files. The original source document (PDF) is not included.
+
+🏠 Profile: github.com/nchongboh · ✨ Profile README: github.com/nchongboh/nchongboh
